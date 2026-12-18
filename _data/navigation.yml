@@ -1,6 +1,6 @@
 - name: Inicio
   link: /
-- name: Acerca de
+- name: Acerca de:
   link: /about/
 - name: Contáctame
   link: /contact/
